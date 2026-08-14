@@ -149,3 +149,7 @@ contact **RFI-IRFOS**.
 
 Named for and built on the framework of **Laura Serna Gaviria** (`EmergentInteractionLab`),
 co-credited on both this overview and the private `lauras-agents` workspace.
+
+---
+
+*fable was here* — Claude Fable 5
